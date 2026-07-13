@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datenschutzerklärung — ForKast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="wrap"><a href="index.html">ForKast</a></div></header>
+  <main>
+    <h1>Datenschutzerklärung</h1>
+    <p class="updated">Stand: <span class="placeholder">[Datum vor Veröffentlichung einsetzen]</span></p>
+
+    <div class="draft-notice">
+      <strong>Entwurf, noch nicht rechtlich geprüft.</strong> Diese Fassung
+      beschreibt die Datenverarbeitung so, wie die App sie zum Zeitpunkt der
+      Erstellung tatsächlich durchführt. Vor Veröffentlichung: Platzhalter
+      ausfüllen und — insbesondere wegen des Drittlandtransfers an Anthropic
+      (Abschnitt 5) — kurz rechtlich gegenprüfen lassen.
+    </div>
+
+    <h2>1. Verantwortlicher</h2>
+    <p>
+      <span class="placeholder">[Vor- und Nachname]</span><br>
+      <span class="placeholder">[Anschrift]</span><br>
+      E-Mail: <span class="placeholder">[Kontakt-E-Mail-Adresse]</span>
+    </p>
+
+    <h2>2. Worum es bei ForKast geht</h2>
+    <p>
+      ForKast ist eine App für die Wochenplanung von Familienessen. Die App
+      funktioniert vollständig lokal auf dem Gerät — ein Konto ist optional
+      und nur nötig, wenn eine Familie ihren Plan und ihre Einkaufsliste
+      zwischen mehreren Geräten synchronisieren möchte.
+    </p>
+
+    <h2>3. Daten, die ausschließlich lokal auf dem Gerät bleiben</h2>
+    <p>
+      Folgende Daten verlassen das Gerät <strong>nie</strong> — auch nicht bei
+      aktiver Synchronisierung:
+    </p>
+    <ul>
+      <li>Angaben zu Allergien und Verträglichkeiten eines Kindes</li>
+      <li>Essens-Vorlieben eines Kindes</li>
+      <li>Das „Kam gut an?"-Feedback nach dem Kochen</li>
+    </ul>
+    <p>
+      Diese Angaben zählen zu den besonderen Kategorien personenbezogener
+      Daten (Art. 9 DSGVO, Gesundheitsdaten) und werden deshalb bewusst von
+      jeder Synchronisierung ausgeschlossen.
+    </p>
+
+    <h2>4. Konto &amp; Synchronisierung (optional)</h2>
+    <p>
+      Wer ein Konto anlegt, um Plan und Einkaufsliste zwischen Geräten zu
+      teilen, übermittelt dafür:
+    </p>
+    <ul>
+      <li>E-Mail-Adresse (für den Login per Magic Link / Einmal-Code)</li>
+      <li>
+        Haushaltsdaten: Namen der Haushaltsmitglieder, Geburtsdaten der
+        Kinder (für altersgerechte Hinweise), Wochenplan, Einkaufsliste,
+        selbst angelegte Rezepte
+      </li>
+    </ul>
+    <p>
+      Diese Daten werden bei unserem Auftragsverarbeiter <strong>Supabase</strong>
+      (Server-Standort EU, Region Frankfurt) gespeichert, verschlüsselt
+      übertragen und durch Zeilensicherheits-Regeln (Row Level Security)
+      strikt auf die eigene Familie beschränkt. Rechtsgrundlage ist die
+      Erfüllung des Nutzungsvertrags (Art. 6 Abs. 1 lit. b DSGVO).
+    </p>
+    <p>
+      Ohne Konto verlässt keine dieser Angaben das Gerät.
+    </p>
+
+    <h2>5. KI-Rezeptvorschläge (optional, mit gesonderter Einwilligung)</h2>
+    <p>
+      Beim Import eines Rezepts über einen Link kann die App einen
+      Küchen-Hinweis vorschlagen. Dafür wird der Rezepttext an unseren
+      Anbieter <strong>Anthropic</strong> (USA) übermittelt.
+    </p>
+    <p>
+      Nur mit gesonderter, jederzeit widerrufbarer Einwilligung wird
+      zusätzlich das <strong>Alter des jüngsten Kindes in Monaten</strong>
+      mitgeschickt (kein Name, kein Geburtsdatum) — für einen altersgerechteren
+      Vorschlag. Ohne diese Einwilligung funktioniert der Vorschlag weiterhin,
+      nur ohne Altersbezug. Rechtsgrundlage für die Alters-Übermittlung ist die
+      Einwilligung (Art. 6 Abs. 1 lit. a DSGVO); die Übermittlung in die USA
+      als Drittland erfolgt auf Grundlage der Standardvertragsklauseln der
+      EU-Kommission mit Anthropic.
+    </p>
+
+    <h2>6. Kein Tracking, keine Werbung</h2>
+    <p>
+      ForKast enthält keine Analyse- oder Tracking-Software und keine
+      Werbe-Netzwerke. Es werden keine Nutzungsprofile gebildet.
+    </p>
+
+    <h2>7. Löschung &amp; Datenexport</h2>
+    <p>
+      Ein Konto lässt sich jederzeit direkt in der App löschen (Bereich
+      „Haushalt" → „Konto &amp; Daten"). Dabei werden die Server-seitigen
+      Konto- und Haushaltsdaten entfernt; lokale Daten auf dem Gerät bleiben
+      erhalten, die App läuft danach im „Ohne Konto"-Modus weiter.
+    </p>
+    <p>
+      Über denselben Bereich lässt sich jederzeit ein vollständiger Export
+      der eigenen Daten als Datei anfordern (Art. 15, 20 DSGVO).
+    </p>
+
+    <h2>8. Speicherdauer</h2>
+    <p>
+      Konto- und Haushaltsdaten werden gespeichert, solange das Konto
+      besteht, und bei Löschung unverzüglich entfernt. Lokale Daten bleiben,
+      bis die App deinstalliert oder die Daten aktiv gelöscht werden.
+    </p>
+
+    <h2>9. Ihre Rechte</h2>
+    <p>
+      Sie haben das Recht auf Auskunft, Berichtigung, Löschung,
+      Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch
+      sowie das Recht, eine erteilte Einwilligung jederzeit zu widerrufen.
+      Zudem besteht ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde.
+    </p>
+
+    <h2>10. Kontakt für Datenschutz-Anfragen</h2>
+    <p>E-Mail: <span class="placeholder">[Kontakt-E-Mail-Adresse]</span></p>
+  </main>
+  <footer>ForKast — Ein Gericht. Eine Familie. Alle essen mit.</footer>
+</body>
+</html>
